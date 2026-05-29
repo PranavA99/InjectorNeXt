@@ -1,0 +1,14 @@
+.venv
+AID
+graphs
+NWPU
+*.class
+*.java
+*.py
+testing.ipynb
+ViT.ipynb
+*.xml
+rpy.ipynb
+*.db
+*.pkl
+model_weights
