@@ -1,6 +1,6 @@
 .venv
 AID
-graphs
+graphs*
 NWPU
 *.class
 *.java
@@ -12,3 +12,7 @@ rpy.ipynb
 *.db
 *.pkl
 model_weights
+metrics_old
+seed*
+*.txt
+*Zone.Identifier
